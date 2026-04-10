@@ -1,0 +1,9 @@
+com\userhub\AppContextListener.class
+com\userhub\ProfileServlet.class
+com\userhub\LoginServlet.class
+com\userhub\RegisterServlet.class
+com\userhub\DBConnection.class
+com\userhub\UserServlet.class
+com\userhub\LogoutServlet.class
+com\userhub\User.class
+com\userhub\UserDAO.class
