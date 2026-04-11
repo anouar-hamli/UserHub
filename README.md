@@ -112,3 +112,14 @@ target/UserHub.war
 ## 👨‍💻 Author
 
 **UserHubPro** — Java Servlet + JSP + MySQL Project
+
+
+
+## First User Profile
+
+- **Email:** admin@example.com  
+- **Password:** admin123 (hidden for security)
+
+### Notes
+- This account appears to be an **admin user**
+- Make sure to store credentials securely (never expose plain passwords in UI or logs)
